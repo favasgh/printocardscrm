@@ -1,0 +1,17 @@
+{
+  "short_name": "Printo Cards and Technologies",
+  "name": "Printo Cards and Technologies ERP-CRM",
+  "icons": [
+    {
+      "src": "/printo-icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#1A1A2E",
+  "theme_color": "#F26622",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "description": "Modular ERP & CRM for Printo Cards and Technologies."
+}
